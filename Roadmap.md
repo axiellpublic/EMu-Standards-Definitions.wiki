@@ -1,7 +1,7 @@
 # Request from Axiell that a module working group is needed.
 - Axiell will create the working googledocs
 
-# Define these things: 
+# Define these things
 
 1. Purpose
 2. Membership
