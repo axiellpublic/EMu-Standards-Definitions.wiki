@@ -1,6 +1,9 @@
 # Welcome to the EMu Standards Module wiki!
-
 We'll be keeping track of all things to do with the estandards module here.
+
+
+## Module Status
+- August 2024: Maintanace
 
 ## What is the estandards module?
 ### Background
